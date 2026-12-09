@@ -23,7 +23,12 @@ A personal medical-management application built with **.NET 10 Blazor Web App us
 - [Browse the source and screenshots](https://github.com/stefano-magistri/Praxiom)
 - [See Praxiom alongside my professional case studies](https://stefano-magistri.github.io/)
 
+### Technical Articles
+
+- [From shared SQL scripts to a VS Code task: rebuilding our SQL Server release workflow](https://dev.to/smagistri1981/from-shared-sql-scripts-to-a-vs-code-task-rebuilding-our-sql-server-release-workflow-4fdd) — Git-backed schema comparisons with Redgate, ticket-linked data changes and a VS Code task that generates schema SQL for review.
+
 ### Connect
 
 - 🌐 [Portfolio](https://stefano-magistri.github.io/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/stefano-magistri/)
+- [DEV Community](https://dev.to/smagistri1981)
