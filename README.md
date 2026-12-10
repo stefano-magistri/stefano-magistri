@@ -6,6 +6,10 @@ I work on enterprise applications, from maintaining established .NET systems to 
 
 🔗 **[Explore my portfolio](https://stefano-magistri.github.io/)** — projects, architecture and anonymised examples from my professional work.
 
+[**Featured enterprise case study — SQL Server Release Modernisation**](https://stefano-magistri.github.io/#database-release-case-study)
+
+I introduced Git-backed database schema management and developed automated, ticket-linked release tooling within an established enterprise production governance model.
+
 ### What I work with
 
 - **Backend:** C#, .NET Framework, modern .NET, ASP.NET Web Forms, MVC, ASP.NET Core and REST APIs
