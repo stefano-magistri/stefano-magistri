@@ -25,7 +25,10 @@ A personal medical-management application built with **.NET 10 Blazor Web App us
 
 ### Technical Articles
 
-- [From shared SQL scripts to a VS Code task: rebuilding our SQL Server release workflow](https://dev.to/smagistri1981/from-shared-sql-scripts-to-a-vs-code-task-rebuilding-our-sql-server-release-workflow-4fdd) — Git-backed schema comparisons with Redgate, ticket-linked data changes and a VS Code task that generates schema SQL for review.
+I write about practical software engineering, enterprise modernisation and my experience using AI as a development partner while retaining technical ownership.
+
+- [Months of changes, one production release: rebuilding our SQL Server release workflow](https://dev.to/smagistri1981/from-shared-sql-scripts-to-a-vs-code-task-rebuilding-our-sql-server-release-workflow-4fdd) — An engineering journey from manually maintained SQL scripts to Git-backed schema comparisons, ticket-linked data changes, C# and PowerShell release tooling, VS Code integration and AI-assisted development — within an established enterprise release governance model.
+- [More articles on DEV Community](https://dev.to/smagistri1981)
 
 ### Connect
 
