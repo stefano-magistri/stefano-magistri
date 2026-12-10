@@ -38,4 +38,4 @@ I write about practical software engineering, enterprise modernisation and my ex
 
 - 🌐 [Portfolio](https://stefano-magistri.github.io/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/stefano-magistri/)
-- [DEV Community](https://dev.to/smagistri1981)
+- 📝 [DEV Community](https://dev.to/smagistri1981)
